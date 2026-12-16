@@ -1,0 +1,17 @@
+# .NET
+**/bin/
+**/obj/
+
+# Angular
+**/node_modules/
+**/dist/
+**/.angular/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
