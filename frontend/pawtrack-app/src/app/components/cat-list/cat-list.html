@@ -1,0 +1,90 @@
+<div class="min-h-screen bg-gray-100 p-8">
+  <div class="mx-auto max-w-5xl">
+    <h1 class="mb-6 text-3xl font-bold text-gray-800">My Cats</h1>
+
+    <nav class="bg-white shadow-sm border-b border-gray-200 rounded-xl my-5">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-start gap-12">
+        <!-- Logo -->
+
+        <!-- Navigation -->
+        <div class="flex items-center gap-6">
+          <a
+            (click)="getCats()"
+            class="text-gray-600 hover:text-orange-500 transition cursor-pointer"
+          >
+            Show all cats
+          </a>
+
+          <a
+            (click)="showOnlyOverweightCats()"
+            class="text-gray-600 hover:text-orange-500 transition cursor-pointer"
+          >
+            Show overweight cats
+          </a>
+
+          <a
+            (click)="showOnlyUnderweightCats()"
+            class="text-gray-600 hover:text-orange-500 transition cursor-pointer"
+          >
+            Show underweight cats
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="rounded-xl bg-white p-6 shadow my-5">
+      <p class="text-gray-600 bold font-bold">
+        Welcome to your cat collection! right now you have a total of {{ cats.length }} cats.
+        Weighing a total of {{ getTotalWeight() | number: '1.1-2' }} kg. Thats an average of
+        {{ getTotalWeight() / cats.length | number: '1.1-2' }} kg per cat. This means your cats are
+        probably {{ getWeightStatus(getTotalWeight() / cats.length) }}.
+      </p>
+    </div>
+
+    @if (cats.length > 0) {
+      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        @for (cat of cats; track cat.id) {
+          <div
+            class="rounded-xl p-6 shadow"
+            [class.bg-white]="getWeightStatus(cat.weightInKg) === 'healthy'"
+            [class.bg-orange-200]="getWeightStatus(cat.weightInKg) !== 'healthy'"
+          >
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 class="text-xl font-bold text-gray-800">
+                  {{ cat.name }}
+                </h2>
+
+                <p class="mt-2 text-gray-600">Weight: {{ cat.weightInKg }} kg</p>
+
+                <p class="text-gray-600">Born: {{ cat.birthDate | date: 'dd-MM-yyyy' }}</p>
+              </div>
+
+              <span class="text-6xl">
+                {{ cat.emoji }}
+              </span>
+            </div>
+
+            <div class="mt-4 flex gap-2">
+              <a
+                [routerLink]="['/cats', cat.id, 'edit']"
+                class="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700"
+              >
+                Edit
+              </a>
+
+              <button
+                (click)="deleteCat(cat.id)"
+                class="rounded-lg bg-red-600 px-4 py-2 text-white hover:bg-red-700"
+              >
+                Delete
+              </button>
+            </div>
+          </div>
+        }
+      </div>
+    } @else {
+      <p class="text-gray-500">No cats found.</p>
+    }
+  </div>
+</div>
