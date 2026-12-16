@@ -1,0 +1,7 @@
+@if (loading()) {
+  <p>Verbinding controleren...</p>
+} @else if (error()) {
+  <p>{{ error() }}</p>
+} @else {
+  <p>Back-end: {{ response()?.status }} ({{ response()?.application }})</p>
+}
