@@ -8,16 +8,12 @@ export interface HealthResponse {
   application: string;
 }
 
-// Angular maakt automatisch één exemplaar van deze service aan voor de hele app.
-// Je hoeft hem dus nergens in een providers-lijst te zetten.
 @Injectable({
   providedIn: 'root',
 })
 export class Health {
-  // Haalt HttpClient op via inject(); zo hoeft de constructor niet te worden gebruikt.
   private readonly http = inject(HttpClient);
 
-  // Geeft een Observable terug; er wordt pas een verzoek gedaan als iemand subscribe() aanroept.
   getHealth(): Observable<HealthResponse> {
     return this.http.get<HealthResponse>(`${environment.apiUrl}/health`);
   }
