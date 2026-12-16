@@ -32,13 +32,40 @@
       </div>
     </nav>
 
-    <div class="rounded-xl bg-white p-6 shadow my-5">
-      <p class="text-gray-600 bold font-bold">
-        Welcome to your cat collection! right now you have a total of {{ cats.length }} cats.
-        Weighing a total of {{ getTotalWeight() | number: '1.1-2' }} kg. Thats an average of
-        {{ getTotalWeight() / cats.length | number: '1.1-2' }} kg per cat. This means your cats are
-        probably {{ getWeightStatus(getTotalWeight() / cats.length) }}.
-      </p>
+    <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 my-5">
+      <h2 class="text-2xl font-bold text-gray-800 mb-1 text-center">🐱 Your Cat Family</h2>
+
+      <p class="text-gray-500 mb-6 text-center">Here's a little overview of your furry friends!</p>
+
+      <div class="grid grid-cols-3 gap-4 text-center">
+        <div>
+          <p class="text-3xl font-bold text-orange-500">{{ cats.length }}</p>
+          <p class="text-sm text-gray-500">Lovely cats</p>
+        </div>
+
+        <div>
+          <p class="text-3xl font-bold text-orange-500">
+            {{ getTotalWeight() | number: '1.1-2' }} kg
+          </p>
+          <p class="text-sm text-gray-500">Total weight</p>
+        </div>
+
+        <div>
+          <p class="text-3xl font-bold text-orange-500">
+            {{ getTotalWeight() / cats.length | number: '1.1-2' }} kg
+          </p>
+          <p class="text-sm text-gray-500">Average weight</p>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-gray-100">
+        <p class="text-gray-600 text-sm text-center">
+          Your cats are probably
+          <span class="font-bold text-orange-500">
+            {{ getWeightStatus(getTotalWeight() / cats.length) }} </span>. Keep tracking their
+          weight to make sure they stay happy and healthy! 😺
+        </p>
+      </div>
     </div>
 
     @if (cats.length > 0) {
