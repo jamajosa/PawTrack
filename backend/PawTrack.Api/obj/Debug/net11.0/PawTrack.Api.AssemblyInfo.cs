@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PawTrack.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+05c32486e736d1d3f257627a81468bebec619f19")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e34965bc44d47122b17bb364993c1b3814a3a26d")]
 [assembly: System.Reflection.AssemblyProductAttribute("PawTrack.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PawTrack.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
