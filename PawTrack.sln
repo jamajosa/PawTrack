@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12402.416 oobstable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PawTrack.Api", "backend\PawTrack.Api\PawTrack.Api.csproj", "{8C991A4E-0F5B-460A-A550-6D7ABD122AF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PawTrack.Migrator", "backend\PawTrack.Migrator\PawTrack.Migrator.csproj", "{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -29,11 +31,26 @@ Global
 		{8C991A4E-0F5B-460A-A550-6D7ABD122AF4}.Release|x64.Build.0 = Release|Any CPU
 		{8C991A4E-0F5B-460A-A550-6D7ABD122AF4}.Release|x86.ActiveCfg = Release|Any CPU
 		{8C991A4E-0F5B-460A-A550-6D7ABD122AF4}.Release|x86.Build.0 = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|x64.Build.0 = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Debug|x86.Build.0 = Debug|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|x64.ActiveCfg = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|x64.Build.0 = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|x86.ActiveCfg = Release|Any CPU
+		{54C0A38D-E779-70BA-D69D-CD22D5BF32F5}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{8C991A4E-0F5B-460A-A550-6D7ABD122AF4} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4607E5D6-737F-4392-AEC0-E58A5823E423}
 	EndGlobalSection
 EndGlobal
